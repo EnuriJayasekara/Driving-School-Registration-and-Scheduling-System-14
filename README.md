@@ -154,6 +154,13 @@ Through the development of DriveEdu, our team gained practical experience in:
 
 ---
 
+## 👨‍💻 Project Lead
+
+**EnuriJayasekara**  
+Group Leader
+
+---
+
 ## 📄 License
 
 This project was developed for academic purposes as part of the **SE1020 – Object-Oriented Programming** module at the **Sri Lanka Institute of Information Technology (SLIIT)**.
